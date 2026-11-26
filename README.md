@@ -10,7 +10,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Cloud Engineering student at Asia Pacific University, focused on building things that are actually deployed — not just coded and left on localhost. My work spans full-stack web development, infrastructure-as-code, and real cloud deployments on AWS.
+I'm a Cloud Engineering student at Asia Pacific University, focused on building things that are actually deployed. I don't just code and leave my projects on localhost. My work spans full-stack web development, infrastructure-as-code, and real cloud deployments on AWS. Currently expanding to Azure,and GCP but thats a later story. "wink".
 
 - 🔭 **Working on:** deploying real infrastructure with Terraform on AWS (S3, CloudFront, Lambda, DynamoDB, API Gateway)
 - 🌱 **Currently learning:** containers/Docker, and studying for the Terraform Associate certification
